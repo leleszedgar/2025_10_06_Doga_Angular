@@ -1,0 +1,20 @@
+<div class="container">
+  <h1>Európa országai</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Név</th>
+        <th>Főváros</th>
+        <th>Népesség</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let orszag of orszagok">
+        <td>{{ orszag.name }}</td>
+        <td>{{ orszag.capital }}</td>
+        <td>{{ orszag.pop | number }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
